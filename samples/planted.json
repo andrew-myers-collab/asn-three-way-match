@@ -1,0 +1,153 @@
+{
+  "today": "2026-12-10",
+  "clean_pos": [
+    "PO-DEMO-3001",
+    "PO-DEMO-3008"
+  ],
+  "findings": [
+    {
+      "rule": "MAT005",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3002",
+      "item": "DEMO-SKU-C1",
+      "lot": "",
+      "defect": "short receipt"
+    },
+    {
+      "rule": "MAT005",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3002",
+      "item": "DEMO-SKU-C2",
+      "lot": "",
+      "defect": "over receipt"
+    },
+    {
+      "rule": "MAT001",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3002",
+      "item": "DEMO-SKU-C5",
+      "lot": "",
+      "defect": "item shipped but not on PO"
+    },
+    {
+      "rule": "MAT002",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3002",
+      "item": "DEMO-SKU-C4",
+      "lot": "",
+      "defect": "item received but not shipped"
+    },
+    {
+      "rule": "MAT003",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3002",
+      "item": "DEMO-SKU-C3",
+      "lot": "",
+      "defect": "item shipped but not received"
+    },
+    {
+      "rule": "MAT004",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3003",
+      "item": "DEMO-SKU-D1",
+      "lot": "",
+      "defect": "shipped over PO quantity"
+    },
+    {
+      "rule": "MAT012",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3003",
+      "item": "DEMO-SKU-D1",
+      "lot": "",
+      "defect": "received over PO quantity (matches 856)"
+    },
+    {
+      "rule": "MAT004",
+      "severity": "WARN",
+      "po": "PO-DEMO-3003",
+      "item": "DEMO-SKU-D2",
+      "lot": "",
+      "defect": "shipped under PO, due date passed"
+    },
+    {
+      "rule": "MAT007",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3004",
+      "item": "DEMO-SKU-E1",
+      "lot": "LOT-E1B",
+      "defect": "lot received but not shipped"
+    },
+    {
+      "rule": "MAT008",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3004",
+      "item": "DEMO-SKU-E2",
+      "lot": "LOT-E2B",
+      "defect": "lot shipped but not received"
+    },
+    {
+      "rule": "MAT009",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3004",
+      "item": "DEMO-SKU-E3",
+      "lot": "LOT-E3A",
+      "defect": "lot quantity swapped"
+    },
+    {
+      "rule": "MAT009",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3004",
+      "item": "DEMO-SKU-E3",
+      "lot": "LOT-E3B",
+      "defect": "lot quantity swapped"
+    },
+    {
+      "rule": "MAT006",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3005",
+      "item": "DEMO-SKU-F1",
+      "lot": "",
+      "defect": "unknown UoM DZ"
+    },
+    {
+      "rule": "MAT010",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3006",
+      "item": "",
+      "lot": "",
+      "defect": "ASN with no receipt past transit"
+    },
+    {
+      "rule": "MAT010",
+      "severity": "INFO",
+      "po": "PO-DEMO-3007",
+      "item": "",
+      "lot": "",
+      "defect": "ASN with no receipt, in transit"
+    },
+    {
+      "rule": "MAT011",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3099",
+      "item": "",
+      "lot": "",
+      "defect": "duplicate receipt id"
+    },
+    {
+      "rule": "MAT013",
+      "severity": "WARN",
+      "po": "PO-DEMO-3099",
+      "item": "",
+      "lot": "",
+      "defect": "receipt for a PO with no ASN"
+    },
+    {
+      "rule": "MAT002",
+      "severity": "ERROR",
+      "po": "PO-DEMO-3099",
+      "item": "DEMO-SKU-P1",
+      "lot": "",
+      "defect": "receipt for a PO with no ASN"
+    }
+  ]
+}
