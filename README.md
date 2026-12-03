@@ -1,5 +1,7 @@
 # asn-three-way-match
 
+[![ci](https://github.com/andrew-myers-collab/asn-three-way-match/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/asn-three-way-match/actions/workflows/ci.yml)
+
 A supplier ship notice (X12 856), the receipt posted by the warehouse (X12 944), and the purchase order (PO) should agree on item, quantity, and lot. This tool matches the three by PO number and reports each difference with a rule ID (`MAT001` to `MAT013`). It also finds shipments that were announced but not received after the expected transit time. Python 3, standard library only.
 
 ## Quick start
