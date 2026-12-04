@@ -166,3 +166,7 @@ The 856 and 944 layouts are the same synthetic 4010-style layouts as `x12-edi-va
 - The sample data is fixed (no randomness). `planted.json` lists every planted defect, and a test checks that the demo finds exactly those.
 
 All data in this repository is synthetic. Names, part numbers and PO numbers are fake.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
